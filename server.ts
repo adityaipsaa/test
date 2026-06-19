@@ -12,3 +12,6 @@ const server = http.createServer(requestListener);
 server.listen(port, () => {
   console.log(`Server running at http://localhost:${port}/`);
 });
+
+//some commit message added 
+console.log("Server is running...");
